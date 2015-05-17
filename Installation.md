@@ -10,7 +10,7 @@ These create five subdirectories.
 
 ###NPM installation
 
-Now run npm for each of them. Run these from the parent directory itself.
+Now run npm for each of them.
 
 1. npm install folders
 2. npm install folders-ssh
