@@ -9,3 +9,13 @@
 4. git clone https://github.com/foldersjs/folders-ftp.git
 
 5. git clone https://github.com/foldersjs/folders-gulp.git
+
+These create five subdirectories. Now run npm for each of them:
+
+1. npm install folders
+2. npm install folders-ssh
+3. npm install folders-hdfs
+4. npm install folders-gulp
+5. npm install folders-ftp
+
+These install separately libraries under a new directory called node_modules. 
