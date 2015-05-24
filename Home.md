@@ -16,3 +16,4 @@ In the project folder, run the node package manager, npm, to install package dep
 ```sh
 npm install
 ```
+Each repository contains src/test folder with files for testing the code in the src folder itself. 
