@@ -1,6 +1,6 @@
 ### Node
 
-node <filename>.js - executes the file in node environment
+node filename.js - executes the file in node environment
 
 ### NPM
 
@@ -20,4 +20,6 @@ https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md
 
 Some of the folders-project include test directory under src. You can run each
 js file with node command. There are also gulp test cases and you can run those
-with command: gulp test
+with command: 
+
+gulp test
