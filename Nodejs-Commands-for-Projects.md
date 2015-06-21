@@ -10,9 +10,9 @@ https://docs.npmjs.com/
 
 ### Gulp
 
-gulp <task> 
+gulp taskname 
 
-Gulp is a tasker. There must be a gulpfile.js in the project, <task> is defined in it. 
+Gulp is a tasker. There must be a gulpfile.js in the project, the taskname is defined in it. 
 
 https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md
 
