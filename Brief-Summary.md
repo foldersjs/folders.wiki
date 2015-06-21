@@ -1,6 +1,6 @@
-#1. Foldersio Nodejs Projects Summary
+Foldersio Nodejs Projects Summary
 
-These projects use the Node.js technology which is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. The main purposes are the following:
+These projects use the Node.js technology which is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. The main purposes of these projects are the following:
 
 1. Prototyping of endpoints such as a simple responding server for FileRequest and DirectoryListRequest.
 2. Light deployments for customer demos.
